@@ -221,31 +221,40 @@
   ],
   "cards": [
     {
-      "id": 1796134283412,
+      "id": 1796141236523,
       "authorId": 1795800655342,
       "rankId": "r4",
       "title": "Ехидна",
       "desc": "",
-      "image": "https://ik.imagekit.io/e879ksw3s/card_1796134281974_49952.webp",
-      "thumb": "https://ik.imagekit.io/e879ksw3s/card_1796134281974_49952.webp?tr=w-480"
+      "image": "https://ik.imagekit.io/e879ksw3s/card_1796141235279_72157.webp",
+      "thumb": "https://ik.imagekit.io/e879ksw3s/card_1796141235279_72157.webp?tr=w-480"
     },
     {
-      "id": 1796134253648,
+      "id": 1796141221817,
       "authorId": 1795800655342,
       "rankId": "r4",
       "title": "Аянами Рей",
       "desc": "",
-      "image": "https://ik.imagekit.io/e879ksw3s/card_1796134251926_32497.webp",
-      "thumb": "https://ik.imagekit.io/e879ksw3s/card_1796134251926_32497.webp?tr=w-480"
+      "image": "https://ik.imagekit.io/e879ksw3s/card_1796141220350_67002.webp",
+      "thumb": "https://ik.imagekit.io/e879ksw3s/card_1796141220350_67002.webp?tr=w-480"
     },
     {
-      "id": 1796134219409,
+      "id": 1796141210284,
       "authorId": 1795800655342,
       "rankId": "r4",
       "title": "Zero Two",
       "desc": "",
-      "image": "https://ik.imagekit.io/e879ksw3s/card_1796134218165_27530.webp",
-      "thumb": "https://ik.imagekit.io/e879ksw3s/card_1796134218165_27530.webp?tr=w-480"
+      "image": "https://ik.imagekit.io/e879ksw3s/card_1796141208852_50515.webp",
+      "thumb": "https://ik.imagekit.io/e879ksw3s/card_1796141208852_50515.webp?tr=w-480"
+    },
+    {
+      "id": 1796141190771,
+      "authorId": 1795800655342,
+      "rankId": "r4",
+      "title": "Шикоку",
+      "desc": "",
+      "image": "https://ik.imagekit.io/e879ksw3s/card_1796141188309_71663.webp",
+      "thumb": "https://ik.imagekit.io/e879ksw3s/card_1796141188309_71663.webp?tr=w-480"
     },
     {
       "id": 1795871460117,
