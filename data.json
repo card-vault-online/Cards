@@ -245,6 +245,33 @@
   ],
   "cards": [
     {
+      "id": 1796677021317,
+      "authorId": 1795547922994,
+      "rankId": "r4",
+      "title": "Сэмиу",
+      "desc": "",
+      "image": "https://ik.imagekit.io/e879ksw3s/card_1796677020567_61908.webp",
+      "thumb": "https://ik.imagekit.io/e879ksw3s/card_1796677020567_61908.webp?tr=w-480"
+    },
+    {
+      "id": 1796676901597,
+      "authorId": 1795547922994,
+      "rankId": "r4",
+      "title": "Нана",
+      "desc": "",
+      "image": "https://ik.imagekit.io/e879ksw3s/card_1796676900144_93309.webp",
+      "thumb": "https://ik.imagekit.io/e879ksw3s/card_1796676900144_93309.webp?tr=w-480"
+    },
+    {
+      "id": 1796676873400,
+      "authorId": 1795871403420,
+      "rankId": "r4",
+      "title": "Рэн Хондзё",
+      "desc": "二〇二六年九月二十三日\nТы же помнишь стоп-слово?",
+      "image": "https://ik.imagekit.io/e879ksw3s/card_1796676871603_93713.webp",
+      "thumb": "https://ik.imagekit.io/e879ksw3s/card_1796676871603_93713.webp?tr=w-480"
+    },
+    {
       "id": 1796486125516,
       "authorId": 1795546252012,
       "rankId": "r3",
