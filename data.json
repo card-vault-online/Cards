@@ -245,6 +245,15 @@
   ],
   "cards": [
     {
+      "id": 1798692616644,
+      "authorId": 1795800655342,
+      "rankId": "r_1795861005707",
+      "title": "Еллен Джо",
+      "desc": "",
+      "image": "https://ik.imagekit.io/e879ksw3s/card_1798692614235_42516.webp",
+      "thumb": "https://ik.imagekit.io/e879ksw3s/card_1798692614235_42516.webp?tr=w-480"
+    },
+    {
       "id": 1798620499486,
       "authorId": 1795800655342,
       "rankId": "r4",
